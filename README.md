@@ -1,2 +1,12 @@
-# aslakwhiffen.github.io
-A personal website with information about my career path, interests and future projects.
+Hey! You have reached my personal website, welcome! Below you can read a monolog about myself but on the side please see other cool stuff that I am doing.
+
+I studied mathematics and physics at the University of Helsinki for around 3 years of undergraduate studies. I was set to study theoretical physics or mathematics and become a researcher but I was slowly humbled by some of the upper division courses. I part of me still wants to pursue this dream but I also have other interests and I believe that applying the knowledge from these field to solve problems in other areas in society is very important and can be possibly even more fulfilling, at least in my opinion.
+I then completed my thesis with Markus Juvonen and Professor Samuli Siltanen from the Inverse Problems group at the University of Helsinki, titled the “JPEG and the Discrete Cosine Transform”. If you ever wondered what goes on behind the images that are saved on your phone and want to know, feel free to check out my thesis. 
+
+I then had a somewhat substantial shift in fields. After working one summer (the summer of 2023) in Prof. Juha Kangasluoma group, I decided to continue into the atmospheric sciences specializing in aerosol physics.
+
+For those outside of the field, aerosol physics is all about studying small particles in the air, smaller than the width of a hair strand, and measuring them. A typical example is dust particles in the air that can create a reddish hue as the sun sets. These particles are important to study because they have a very real impact on the climate and severely harm the lungs of citizens living in polluted cities. 
+
+In the group we developed instruments that measured these aerosols, trying to improve the current methods of measurement. The instrument in particular that I focused on was the Differential Mobility Particle Sizer (DMPS/SMPS) which is I know a real mouth full of a title. This instrument can measure particles from the tens of nanometres to the micrometre range. For context a hair-strand is 50 micronmetre in diameter so very small.  My tasks there were the usual data analysis: I programmed functions and tools using Pandas in Python and MATLAB, and applied statistical tests to the clean and nicely organized data. I also implemented numerical simulations from the literature, solving a system of differential equations that included diffusive, electrostatic, and other effects in aerosol physics, which I won’t go into detail. 
+
+I haven’t just been sitting in an office, I have also got my hand dirty and assembled and serviced the beloved instrument, the DMPS. I booted it up with new and improved measurement routine in Python to replace the old software and tinkered around with pipes, blowers, screws, flow meters, control switches, you name it.
